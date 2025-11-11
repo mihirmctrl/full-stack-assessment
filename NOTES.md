@@ -9,23 +9,23 @@
 ## What I Completed
 
 ### Frontend
-- [ ] Sidebar search input
-- [ ] Full Text Search toggle
-- [ ] Sort dropdown
-- [ ] Collapsible filter sections
-- [ ] Reset Filters button
-- [ ] Candidate list display
-- [ ] Candidate card components
-- [ ] Pagination component
-- [ ] Search filtering functionality
-- [ ] Sort functionality
-- [ ] Pagination logic
+- [x] Sidebar search input
+- [] Full Text Search toggle
+- [x] Sort dropdown
+- [x] Collapsible filter sections
+- [x] Reset Filters button
+- [x] Candidate list display
+- [] Candidate card components
+- [] Pagination component
+- [x] Search filtering functionality
+- [x] Sort functionality
+- [x] Pagination logic
 
 ### Backend
-- [ ] GET /api/candidates endpoint
-- [ ] Filtering by search term
-- [ ] Sorting logic
-- [ ] Pagination logic
+- [x] GET /api/candidates endpoint
+- [x] Filtering by search term
+- [x] Sorting logic
+- [x] Pagination logic
 - [ ] CORS configuration
 
 ### Styling
@@ -37,6 +37,10 @@
 ## What I Would Do With More Time
 
 [List features, improvements, or refactorings you would add if you had more time]
+- Add styling in component
+- Add logger
+- Use linting, formatting tool
+- Write logic in multiple file
 
 Examples:
 - Add loading states with skeleton loaders
